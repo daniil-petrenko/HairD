@@ -1,0 +1,28 @@
+@theme {
+   --font-main: 'Newsreader', sans-serif;
+   --font-secondary: 'Manrope', sans-serif;
+
+   --text-base: 18px;
+
+   --mn-width: 20rem;
+   --mx-width: 80.875rem;
+
+   --color-main: #f6d9bb;
+   --color-secondary: #b8b0bb;
+
+   --breakpoint-*: initial;
+   --breakpoint-xl: 90.5625rem;
+   --breakpoint-lg: 73.125rem;
+   --breakpoint-md: 61.99875rem;
+   --breakpoint-sm: 47.99875rem;
+   --breakpoint-sm2: 39.99875rem;
+   --breakpoint-xs: 29.99875rem;
+
+   --animate-scroll-line: scrollLine 40s linear infinite;
+
+   @keyframes scrollLine {
+      to {
+         transform: translateX(calc(-50%));
+      }
+   }
+}

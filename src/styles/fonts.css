@@ -1,0 +1,23 @@
+@font-face {
+  font-family: 'Newsreader';
+  src: url('@/assets/fonts/Newsreader-VariableFont.woff2') format('woff2');
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Newsreader';
+  src: url('@/assets/fonts/Newsreader-Italic-VariableFont.woff2') format('woff2');
+  font-weight: 100 900;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Manrope';
+  src: url('@/assets/fonts/Manrope-VariableFont.woff2') format('woff2');
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}

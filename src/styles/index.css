@@ -1,0 +1,29 @@
+@import "tailwindcss";
+@import "./theme.css";
+@import "./fonts.css";
+
+
+@layer base {
+   html {
+      @apply font-main text-base h-full text-main;
+   }
+   body {
+      @apply h-full bg-[#1c1d20];
+   }
+   .wrapper {
+      @apply flex flex-col min-h-full overflow-hidden;
+   }
+   .wrapper > main {
+      @apply flex-auto;
+   }
+   .cnt {
+      @apply max-w-[1294px] px-[15px] mx-auto;
+   }
+
+   :before,
+   :after,
+   a {
+      @apply inline-block;
+   }
+}
+
